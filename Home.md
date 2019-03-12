@@ -10,6 +10,7 @@ All materials were ordered at [CỬA HÀNG IC ĐÂY RỒI](https://icdayroi.com/
 
 1. [Arduino UNO R3 DIP](https://icdayroi.com/arduino-uno-r3-dip) 110.000₫
 2. [Khung Xe Robot](https://icdayroi.com/khung-xe-robot) 68.000₫
+3. [Driver motor L298N](https://icdayroi.com/driver-motor-l298n) 29.000₫
 
 ## Sciencefair 2019
 
